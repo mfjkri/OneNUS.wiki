@@ -1,4 +1,6 @@
-Welcome to the One-NUS
+Welcome to oneNUS, a webforum designed with simplicity in mind.
+
+For documentation see: [README](https://github.com/mfjkri/One-NUS/blob/master/README.md)
 
 # Credits
 
