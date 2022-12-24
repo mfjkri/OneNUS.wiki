@@ -4,4 +4,4 @@ Welcome to the One-NUS
 
 - Project structure inspiration: https://github.com/alan2207/bulletproof-react
 - Logo: https://logoipsum.com/
-- Background: 
+- Background: https://unsplash.com/photos/v6uXUGQSDLY
